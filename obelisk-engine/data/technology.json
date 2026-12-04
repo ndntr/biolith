@@ -1,113 +1,218 @@
 {
-  "updated_at": "2026-12-03T13:06:27.084Z",
+  "updated_at": "2026-12-04T09:51:59.589Z",
   "clusters": [
     {
-      "id": "cluster_8",
+      "id": "cluster_33",
       "coverage": 1,
-      "updated_at": "Thu, 03 Dec 2026 12:15:38 +0000",
-      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "neutral_headline": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "updated_at": "Thu, 03 Dec 2026 22:46:16 +0000",
+      "title": "The NSA&#039;s six steps to prepare for post-quantum cryptography",
+      "neutral_headline": "The NSA&#039;s six steps to prepare for post-quantum cryptography",
       "items": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-          "published_at": "Thu, 03 Dec 2026 12:15:38 +0000",
-          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-          "standfirst": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-          "content": "Without any announcement, AMD added seven new processors to its Ryzen 8000 desktop series. As reported by Wccftech, the new chips will be part of the existing Zen 4 lineup. The processors were discovered via fresh product pages on the AMD website. Each of the seven new 8000-series chips has been given a \"95\" model code and is tuned to a clock speed 100 MHz lower than that of its counterparts. The move extends the lifespan of the 8000 series, which debuted back in January 2024. The flagship offering in the new lineup, the Ryzen 7 8695G, illustrates this pattern perfectly. When the specs are compared to those of the existing Ryzen 7 8700G, they are nearly identical, save for 100 MHz reductions in base and boost clocks on the new entry. Model suffixes carry across to the newer models as well. The G parts have integrated graphics, GE variants have a lower-rated TDP, and F models lack the integrated graphics of the other chips. AMD product pages for the chips list boxed and tray part numbers, but AMD has yet to release any information regarding retail or OEM availability. The company is also listing PRO-branded versions, including the Ryzen 7 PRO 8695G. AMD’s new Ryzen 8000 desktop processors Processor Cores / threads Base / boost (GHz) L3 (MB) iGPU (cores) NPU (TOPS) TDP (W) Ryzen 7 8695G 8 / 16 4.1 / 5.0 16 780M (12) 16 65 Ryzen 7 8695F 8 / 16 4.0 / 4.9 16 None 16 65 Ryzen 5 8595G 6 / 12 4.2 / 4.9 16 760M (8) 16 65 Ryzen 5 8495G 6 / 12 3.4 / 4.9 16 740M (4) None 65 Ryzen 5 8495GE 6 / 12 3.3 / 4.9 16 740M (4) None 35 Ryzen 5 8395F 6 / 12 4.1 / 4.6 16 None None 65 Ryzen 3 8295GE 4 / 8 3.4 / 4.8 8 740M (4) None 35 Source: AMD product specifications. Integrated graphics are Radeon models; F-series processors require discrete graphics. Boost clocks and NPU performance are maximum values. NPU capabilities are unchanged from their predecessors. Read full article Comments",
+          "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+          "published_at": "Thu, 03 Dec 2026 22:46:16 +0000",
+          "title": "The NSA&#039;s six steps to prepare for post-quantum cryptography",
+          "standfirst": "Preparing for quantum-safe encryption means securing today's systems.",
+          "content": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars' Dan Goodin covered what's behind the announcement, what remains unclear, and whether there's cause for alarm. For administrators on the front lines who need to act, a helpful document is available. The NSA released the advisory memo \"Immediate Actions to Push Toward Post-Quantum\" to provide guidance “to be shared broadly to reach all appropriate stakeholders.” The memo serves as a checklist of best practices to ensure what the NSA calls “quick wins with the broadest reach first” and aligns with planned transitions as outlined in Executive Order 14412. The memo lists six ordered steps to prepare organizations for post-quantum cryptography (PQC), with an emphasis on National Security Systems. Inventory The guidance starts by identifying systems that currently use cryptographic algorithms that need updating. Organizations should then harden or replace any vulnerable systems. The guidance covers TLS (Transport Layer Security), IPsec, SSH, PKI (public key infrastructure), Wi-Fi, credentials, and code signing. By creating an inventory of vulnerable systems and dependencies, the NSA says items flagged as mission-critical can be prioritized over more isolated systems. Admins are advised to prioritize any system using algorithms not approved by CNSA 2.0 or CNSA 1.0 (Commercial National Security Algorithm Suite). The memo advises CNSA 1.0 as a baseline for systems that cannot support post-quantum algorithms. Anything that can’t be upgraded even to CNSA 1.0 goes into a mitigation plan, where the memo suggests a hardware refresh as the eventual fix.Read full article Comments",
           "feed_position": 0,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png"
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg"
         }
       ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
-      "popularity_score": 352.15303222222224
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+      "popularity_score": 349.9045586111111
     },
     {
-      "id": "cluster_29",
+      "id": "cluster_45",
       "coverage": 1,
-      "updated_at": "Thu, 03 Dec 2026 10:31:08 +0000",
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "neutral_headline": "Amazon just broke its own record for the largest launch contract in history",
+      "updated_at": "Thu, 03 Dec 2026 21:38:30 +0000",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "neutral_headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "items": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-          "published_at": "Thu, 03 Dec 2026 10:31:08 +0000",
-          "title": "Amazon just broke its own record for the largest launch contract in history",
-          "standfirst": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-          "content": "Amazon and Blue Origin, the top two contributors to Jeff Bezos's net worth, announced a deal Thursday to launch more than 5,000 next-generation broadband satellites on 120 flights of the New Glenn rocket. The launches are set to begin in 2029, with 50 flights on Blue Origin's existing New Glenn 7x2 rocket and 70 missions on the supercharged, yet-to-fly New Glenn 9x4, with nine booster engines, four upper stage engines, and a larger payload fairing volume. Before Thursday, Amazon's launch bookings totaled a little more than 100 rocket flights with a mix of launch providers: United Launch Alliance, Arianespace, Blue Origin, and SpaceX. Those launches are deploying Amazon's initial constellation of more than 3,200 satellites. The new order with Blue Origin will cover Amazon's needs for fielding the second generation of Amazon Leo Internet and direct-to-device satellites for mobility services.Read full article Comments",
-          "feed_position": 1,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
-      "popularity_score": 340.41136555555556
-    },
-    {
-      "id": "cluster_54",
-      "coverage": 1,
-      "updated_at": "Thu, 03 Dec 2026 00:54:35 +0000",
-      "title": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
-      "neutral_headline": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-          "published_at": "Thu, 03 Dec 2026 00:54:35 +0000",
-          "title": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
-          "standfirst": "The test unfolded several hundred miles above Earth in late October.",
-          "content": "China has tested a space-based weapon, the Pentagon confirmed Wednesday, in another sign of the accelerating militarization of space. The orbital test follows an admission by the US military in September that it has deployed its own space weapons. The Chinese weapon demonstration was first reported by Reuters on Tuesday, citing four people familiar with the matter. Reuters reported the test took place in late October in low-Earth orbit, adding that it appeared to be part of a kinetic weapon system capable of attacking another satellite with a missile or projectile. A Pentagon official confirmed the US military is \"aware\" of the test, without disclosing any details. \"This event demonstrates that space is broadly recognized and treated as a warfighting domain and emphasizes that China is actively developing weapons capabilities that threaten US national security interests,\" the US official said.Read full article Comments",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "published_at": "Thu, 03 Dec 2026 21:38:30 +0000",
+          "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+          "standfirst": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+          "content": "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that. Amazon's Seller Central page on children's toys now notes that sellers of AI-enabled products in the category must first provide \"evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child's data.\" The new policy applies to products that are intended for children under 14 years of age and which \"use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child's voice, text, drawings, photos, or gestures,\" Amazon writes. That includes toys that \"require a companion app with AI functionality\" but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off.Read full article Comments",
           "feed_position": 2,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg"
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
         }
       ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
-      "popularity_score": 333.8021988888889
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+      "popularity_score": 335.77511416666664
     },
     {
-      "id": "cluster_63",
+      "id": "cluster_35",
       "coverage": 1,
-      "updated_at": "Wed, 02 Dec 2026 21:59:12 +0000",
-      "title": "Our 24 favorite Michael Caine performances",
-      "neutral_headline": "Our 24 favorite Michael Caine performances",
+      "updated_at": "Thu, 03 Dec 2026 22:27:30 +0000",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "neutral_headline": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
       "items": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-          "published_at": "Wed, 02 Dec 2026 21:59:12 +0000",
-          "title": "Our 24 favorite Michael Caine performances",
-          "standfirst": "The beloved actor and two-time Oscar winner died at the age of 93.",
-          "content": "Beloved legendary actor Sir Michael Caine, a two-time Oscar winner, has died at 93. No cause of death has been disclosed, but the actor had been in poor health in recent years. He is survived by his wife, Shakira Baksh; daughters Dominique and Natasha Haleema; and several grandchildren. “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family—his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much,” the family said in a statement. Born Maurice Micklewhite Jr. in 1933, Caine started his career on the stage in Suffolk under the stage name Michael Scott, moving to London in 1954 to pursue film roles. When he learned another actor was named Michael Scott, his agent advised him to change his name. The Caine Mutiny Court-Martial happened to be playing at a local cinema, so he chose to go by Michael Caine.Read full article Comments",
-          "feed_position": 3,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg"
+          "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+          "published_at": "Thu, 03 Dec 2026 22:27:30 +0000",
+          "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+          "standfirst": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+          "content": "One evening in central Missouri, a man in his mid-30s had a cheesesteak sandwich for dinner. The man was in good health generally and, with nothing amiss later that evening, he headed to bed. But in the middle of the night—approximately six hours after his meal—he awoke in such severe pain he needed help from his wife to get to the bathroom. There, he died on the floor. Medical experts can't say with absolute certainty what led to the man's tragic, untimely death. But all the evidence points to a mysterious meat allergy linked to bites from the lone star tick. The allergy is called alpha-gal syndrome (AGS), which refers to a double-sugar molecule called galactose-α-1,3-galactose. This disaccharide is found in the saliva of certain ticks, including lone star ticks. But it's far from unique to ticks; alpha-gal also decorates the cells of most nonprimate mammals, including those eaten by humans, such as pigs and cows.Read full article Comments",
+          "feed_position": 1,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg"
         }
       ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg",
-      "popularity_score": 319.87914333333333
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
+      "popularity_score": 331.59178083333336
+    },
+    {
+      "id": "cluster_51",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 20:35:00 +0000",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "neutral_headline": "Two intact royal tombs discovered in Guatemalan jungle",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+          "published_at": "Thu, 03 Dec 2026 20:35:00 +0000",
+          "title": "Two intact royal tombs discovered in Guatemalan jungle",
+          "standfirst": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+          "content": "Credit: National Geographic Credit: National Geographic Archaeologists have discovered two 1,650-year-old royal tombs in the Guatemalan jungle that could help resolve a long-standing debate about a crucial period in Maya history, according to a new article in National Geographic. While looters ransacked the area between the 1970s and the 1990s, these tombs remained undisturbed, enabling the team to retrieve several cultural treasures. The debate centers on an event around 378 CE known as the \"entrada,\" when an army from a rival civilization called Teotihuacan attacked La Honradez, an ancient Maya city, and replaced their rulers with new ones who answered to Teotihuacan. Some archaeologists believe that even after this violent attack, relations between the two groups remained largely peaceful and based on trade and diplomacy. For example, evidence suggests the Maya incorporated Teotihuacan iconography into their pottery and painted murals. Another faction thinks that this is incorrect and that the Teotihuacan people repeatedly brutalized the Maya in order to force their culture onto them. Archaeologist and National Geographic Explorer Francisco Estrada-Belli supports this counterview, and his team's latest discovery could provide new evidence for that hypothesis.Read full article Comments",
+          "feed_position": 3,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
+      "popularity_score": 309.71678083333336
+    },
+    {
+      "id": "cluster_56",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 20:01:42 +0000",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "neutral_headline": "Google gives Googlebook OS some much-needed attention in big December update",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "published_at": "Thu, 03 Dec 2026 20:01:42 +0000",
+          "title": "Google gives Googlebook OS some much-needed attention in big December update",
+          "standfirst": "Google is addressing several notable pain points in its new laptop OS.",
+          "content": "Googlebooks launched in October, turning Android into a proper desktop operating system. However, it was still missing a lot compared to more established operating systems. Google hasn't made up all the ground, but the new December Googlebook update includes some noteworthy improvements. Keyboard remaping, file management, media and gaming, and virtual desktops are all getting some attention in the first major Googlebook update. While Googlebooks are Android under the hood, Google recognized that a desktop environment calls for real file management. The Files app did the job at launch, but it was missing some basic features. In this update, Google is getting with the program to add two highly requested features: pinned folders and network shares. SMB storage settings in Googlebook OS. Credit: Google Now, you can pin any folder to the sidebar, allowing you to access it alongside the pre-populated links to downloads, screenshots, and so on. This works with both local and cloud storage platforms like Google Drive. To add network shares, you will have to do a little legwork. The option is under Storage in the main system settings, but you have to manually enter the SMB URL—there's no network scanning. Hey, it's better than nothing.Read full article Comments",
+          "feed_position": 5,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg",
+      "popularity_score": 301.16178083333335
+    },
+    {
+      "id": "cluster_53",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 20:22:32 +0000",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "neutral_headline": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+          "published_at": "Thu, 03 Dec 2026 20:22:32 +0000",
+          "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+          "standfirst": "Happy Rocky Day!",
+          "content": "What is red, white, and blue, a nod to the first Moon landing, and appears in the original Rocky movie released 50 years ago? If you answered \"Apollo Creed in his boxing trunks,\" that is a good guess! It is also incorrect, but it would likely be the most popular answer if this were a poll. Rather, the answer is much more subtle, so much so that you probably need to have lived through that era or be an avid space enthusiast—if not also a space memorabilia collector—to know what it is, let alone spot it on screen. Someone like Steve Kristal.Read full article Comments",
+          "feed_position": 4,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
+      "popularity_score": 299.5090030555556
+    },
+    {
+      "id": "cluster_59",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 19:50:34 +0000",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "neutral_headline": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+          "published_at": "Thu, 03 Dec 2026 19:50:34 +0000",
+          "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+          "standfirst": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+          "content": "Ukraine’s efforts to deploy more battlefield robots instead of human soldiers succeeded in quadrupling monthly robotic missions in 2026—even as Russia’s ongoing invasion of Ukraine has bogged down amid record monthly casualties for Russian military forces. Robotic resupply and casualty evacuation missions carried out by Ukraine’s unmanned ground vehicles (UGVs) surged from just over 7,500 missions in January to more than 31,000 in October, according to Ukraine’s Ministry of Defense. Such ground robots can typically carry several hundred kilograms of payload, including supplies or wounded soldiers, but have also been weaponized to fire machine guns or to carry explosives as kamikaze units. Most of Ukraine’s robots are tasked with carrying out resupply runs and casualty evacuation missions near the frontlines, especially in areas where the presence of hostile drones makes it extremely dangerous for soldiers. Russia has also been deploying ground robots, but Ukraine has a special incentive to use robots whenever possible to reduce its own casualties and offset Russia’s military manpower advantage.Read full article Comments",
+          "feed_position": 6,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
+      "popularity_score": 293.97622527777776
+    },
+    {
+      "id": "cluster_60",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 19:28:02 +0000",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "neutral_headline": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "published_at": "Thu, 03 Dec 2026 19:28:02 +0000",
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "standfirst": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+          "content": "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity threshold, they will be able to break RSA and Elliptic Curve cryptosystems, which form the linchpin for most of today's security controls. The arrival of Q-day, as this future event has come to be known, has been under debate for nearly as long, with some people saying it's still decades out and others warning that it's much more imminent. The NSA statement is the latest signal that Q-day may arrive within the lifetimes of many more of us than expected, but the lack of detail from the agency and the tendency for many to respond to such developments with exaggerated panic makes it hard to know exactly what to think. Here's a list of questions and answers: Same recommendations, heightened urgency Q: What did the NSA say, and how is it different from previous statements from the agency?Read full article Comments",
+          "feed_position": 7,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
+      "popularity_score": 276.6006697222222
     },
     {
       "id": "cluster_67",
       "coverage": 1,
-      "updated_at": "Wed, 02 Dec 2026 21:41:40 +0000",
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "neutral_headline": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "updated_at": "Thu, 03 Dec 2026 18:39:06 +0000",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "neutral_headline": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
       "items": [
         {
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-          "published_at": "Wed, 02 Dec 2026 21:41:40 +0000",
-          "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-          "standfirst": "The EPA said all of its data also shows no evidence of lead deposition.",
-          "content": "Independent environmental scientists in Iowa said on Wednesday that early data from their air monitoring and surface dust sampling suggest that the Army's detonation last week of several tons of deteriorated lead azide did not launch a miles-long plume of neurotoxic lead, as modeling had suggested. \"I think overall, our preliminary findings, while work is still ongoing, is all very good news,” David Cwiertny told WBUR Wednesday. Cwiertny is director of the Center for Health Effects of Environmental Contamination at the University of Iowa and leads a group of scientists independently analyzing environmental samples in the aftermath of the blast. \"It doesn't seem like there was—at least at our sites—evidence of lead deposition or much evidence of any type of plume reaching those sites either,\" he said. The independent researchers' findings—or lack thereof—match data released by the Environmental Protection Agency. Almost immediately after the blast, the EPA began reporting that its air sensors had detected zero lead from the planned detonation. The data that followed, including more released today, has continued to show no lead; today's data indicated that \"there was no deposition of lead in soil.\" Further, the EPA's 30 consecutive hours of air sampling after the detonation registered 0.0 µg/m3 readings, which is \"otherwise referred to as zero detect or non-detect,\" the regulator said.Read full article Comments",
-          "feed_position": 4,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg"
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "published_at": "Thu, 03 Dec 2026 18:39:06 +0000",
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "standfirst": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+          "content": "Jason Hernandez’s 5-year-old daughter is losing sleep in the only home she’s ever known. Ever since Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed. Hernandez has complained to the county health department, citing noise ordinances meant to protect residents from such persistent disturbances. But they told him there was nothing they could do about the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans. Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal humming or whining.” So, he has banded together with neighbors to sue Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations.Read full article Comments",
+          "feed_position": 9,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg"
         }
       ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg",
-      "popularity_score": 302.5869211111111
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "popularity_score": 259.7851141666667
     },
     {
-      "id": "cluster_82",
+      "id": "cluster_61",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 19:17:46 +0000",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "neutral_headline": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+          "published_at": "Thu, 03 Dec 2026 19:17:46 +0000",
+          "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+          "standfirst": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+          "content": "A Republican senator intervened yesterday to stop the fast-track confirmation of a Trump nominee to the Federal Communications Commission, delaying and potentially thwarting a plan to widen the FCC's Republican majority before Democrats take control of the Senate in January. Sen. Thom Tillis (R-N.C.) placed a hold on the confirmation of FCC nominee Danielle Thumann, preventing her from being included in a package of over 100 Trump nominees that Senate Majority Leader John Thune (S.D.) is preparing for fast-track confirmation through the en bloc nominations process. This means Thumann would need to be confirmed in a separate vote instead of being bundled into a single vote covering her and the other 100 or so nominees. The Senate Commerce Committee approved Thumann's nomination on November 18 in a 15-0 vote led by Chairman Ted Cruz (R-Texas). Democrats boycotted the committee vote, saying that Thumann shouldn't be confirmed in the lame-duck session and that she should be paired with a Democratic nominee to fill an empty Democratic seat on the commission.Read full article Comments",
+          "feed_position": 8,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg",
+      "popularity_score": 258.42955861111113
+    },
+    {
+      "id": "cluster_137",
       "coverage": 1,
       "updated_at": "Wed, 02 Dec 2026 19:21:36 +0000",
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
@@ -120,15 +225,183 @@
           "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
           "standfirst": "Google's voice models are finally getting the Gemini 4 treatment.",
           "content": "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google's soon-to-be-released intelligent eyewear. According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds. Credit: Google Read full article Comments",
-          "feed_position": 6,
+          "feed_position": 19,
           "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
         }
       ],
       "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "popularity_score": 293.25247666666667
+      "popularity_score": 151
     },
     {
-      "id": "cluster_77",
+      "id": "cluster_122",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 00:54:35 +0000",
+      "title": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
+      "neutral_headline": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+          "published_at": "Thu, 03 Dec 2026 00:54:35 +0000",
+          "title": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
+          "standfirst": "The test unfolded several hundred miles above Earth in late October.",
+          "content": "China has tested a space-based weapon, the Pentagon confirmed Wednesday, in another sign of the accelerating militarization of space. The orbital test follows an admission by the US military in September that it has deployed its own space weapons. The Chinese weapon demonstration was first reported by Reuters on Tuesday, citing four people familiar with the matter. Reuters reported the test took place in late October in low-Earth orbit, adding that it appeared to be part of a kinetic weapon system capable of attacking another satellite with a missile or projectile. A Pentagon official confirmed the US military is \"aware\" of the test, without disclosing any details. \"This event demonstrates that space is broadly recognized and treated as a warfighting domain and emphasizes that China is actively developing weapons capabilities that threaten US national security interests,\" the US official said.Read full article Comments",
+          "feed_position": 15,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
+      "popularity_score": 146
+    },
+    {
+      "id": "cluster_126",
+      "coverage": 1,
+      "updated_at": "Wed, 02 Dec 2026 21:59:12 +0000",
+      "title": "Our 24 favorite Michael Caine performances",
+      "neutral_headline": "Our 24 favorite Michael Caine performances",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+          "published_at": "Wed, 02 Dec 2026 21:59:12 +0000",
+          "title": "Our 24 favorite Michael Caine performances",
+          "standfirst": "The beloved actor and two-time Oscar winner died at the age of 93.",
+          "content": "Beloved legendary actor Sir Michael Caine, a two-time Oscar winner, has died at 93. No cause of death has been disclosed, but the actor had been in poor health in recent years. He is survived by his wife, Shakira Baksh; daughters Dominique and Natasha Haleema; and several grandchildren. “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family—his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much,” the family said in a statement. Born Maurice Micklewhite Jr. in 1933, Caine started his career on the stage in Suffolk under the stage name Michael Scott, moving to London in 1954 to pursue film roles. When he learned another actor was named Michael Scott, his agent advised him to change his name. The Caine Mutiny Court-Martial happened to be playing at a local cinema, so he chose to go by Michael Caine.Read full article Comments",
+          "feed_position": 16,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg",
+      "popularity_score": 145
+    },
+    {
+      "id": "cluster_85",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 14:50:20 +0000",
+      "title": "Flock&#039;s cameras are everywhere. Its customers are starting to disappear.",
+      "neutral_headline": "Flock&#039;s cameras are everywhere. Its customers are starting to disappear.",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+          "published_at": "Thu, 03 Dec 2026 14:50:20 +0000",
+          "title": "Flock&#039;s cameras are everywhere. Its customers are starting to disappear.",
+          "standfirst": "Flock is realizing that mass surveillance has a PR problem.",
+          "content": "AI-powered surveillance group Flock Safety will cut 28 percent of its workforce as the startup grapples with slowing growth and a public backlash against its technology. The 9-year-old company collates data from tens of thousands of cameras and license plate readers for US law enforcement agencies but has been scrutinized over privacy breaches. Some Republican lawmakers moved to ban or restrict the use of Flock’s technology in their states this year. “[I]t’s no secret that the past year has been the most challenging we’ve faced,\" founders Garrett Langley and Paige Todd wrote in a blog post explaining the more than 350 job cuts. “Some of these challenges are industry-wide, and some are specific to Flock.”Read full article Comments",
+          "feed_position": 11,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg",
+      "popularity_score": 139.9723363888889
+    },
+    {
+      "id": "cluster_129",
+      "coverage": 1,
+      "updated_at": "Wed, 02 Dec 2026 21:41:40 +0000",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "neutral_headline": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+          "published_at": "Wed, 02 Dec 2026 21:41:40 +0000",
+          "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+          "standfirst": "The EPA said all of its data also shows no evidence of lead deposition.",
+          "content": "Independent environmental scientists in Iowa said on Wednesday that early data from their air monitoring and surface dust sampling suggest that the Army's detonation last week of several tons of deteriorated lead azide did not launch a miles-long plume of neurotoxic lead, as modeling had suggested. \"I think overall, our preliminary findings, while work is still ongoing, is all very good news,” David Cwiertny told WBUR Wednesday. Cwiertny is director of the Center for Health Effects of Environmental Contamination at the University of Iowa and leads a group of scientists independently analyzing environmental samples in the aftermath of the blast. \"It doesn't seem like there was—at least at our sites—evidence of lead deposition or much evidence of any type of plume reaching those sites either,\" he said. The independent researchers' findings—or lack thereof—match data released by the Environmental Protection Agency. Almost immediately after the blast, the EPA began reporting that its air sensors had detected zero lead from the planned detonation. The data that followed, including more released today, has continued to show no lead; today's data indicated that \"there was no deposition of lead in soil.\" Further, the EPA's 30 consecutive hours of air sampling after the detonation registered 0.0 µg/m3 readings, which is \"otherwise referred to as zero detect or non-detect,\" the regulator said.Read full article Comments",
+          "feed_position": 17,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg",
+      "popularity_score": 138
+    },
+    {
+      "id": "cluster_83",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 15:00:02 +0000",
+      "title": "Ford issues massive recall after exhaust leaks kill two",
+      "neutral_headline": "Ford issues massive recall after exhaust leaks kill two",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+          "published_at": "Thu, 03 Dec 2026 15:00:02 +0000",
+          "title": "Ford issues massive recall after exhaust leaks kill two",
+          "standfirst": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+          "content": "Ford has issued its 90th recall of the year. The automaker is recalling 270,179 Ford Escapes (model years 2020–2022) and 433,973 Ford Bronco Sports (model years 2021–2024)—all vehicles with Ford’s 1.5 L engine—after two people died from carbon monoxide poisoning. Over time, heat and mechanical stress can cause the catalytic converter’s intake cone to fatigue and crack along a weld. If this happens, exhaust gases can enter the cabin. Ford first started investigating this in 2023 and in the process found 169 possibly related warranty claims as well as some survey data to confirm a problem. But those reports described a noticeable exhaust gas smell, along with noise, and after testing cabin carbon monoxide levels, Ford concluded at the time that “the condition did not pose an unreasonable risk to safety and the investigation was closed on February 28, 2023.”Read full article Comments",
+          "feed_position": 10,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg",
+      "popularity_score": 134.13400305555555
+    },
+    {
+      "id": "cluster_86",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 14:00:19 +0000",
+      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "neutral_headline": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+          "published_at": "Thu, 03 Dec 2026 14:00:19 +0000",
+          "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+          "standfirst": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+          "content": "The 2027 Consumer Electronics Show is just a month away, an event that, over the past decade, has turned into a de facto auto show, heavily focused on autonomy and infotainment. And like a more traditional auto show of old, showing something off at CES means sharing the spotlight with all the other news. Which might be why Ford decided to get ahead of the curve and tell us all about its next hands-free driver assist now, rather than waiting for January. It debuts in the Fathom, the electric pickup that Ford has designed from first principles to be cheaper to make and buy, and more efficient to operate. It seems that ethos applies to the driver assist, too. It was developed by Ford and Latitude AI, a startup the Blue Oval created three years ago after shuttering Argo AI in 2022. Argo had been working on level 4 robotaxis, but after it closed, several hundred employees went to Ford. There, they have applied their know-how to a new system that keeps the human driver in the loop. It was “mission-critical for Ford to develop great and differentiated L2+ and L3 applications,” CEO Jim Farley said at the time. Ford’s Blue Cruise system had been on the road for a little over a year by then, arriving first in the electric F-150 Lightning and the Mustang Mach-E before later rolling out to some internal combustion-powered Ford and Lincoln models. Like similar so-called level 2+ systems, it works on geofenced restricted-access highways and handles the accelerating, braking, steering, and now lane changes, with a gaze-tracking driver monitoring system to ensure that the person behind the wheel is paying attention to the road ahead.Read full article Comments",
+          "feed_position": 12,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg",
+      "popularity_score": 133.13872527777778
+    },
+    {
+      "id": "cluster_99",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 12:15:38 +0000",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "neutral_headline": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+          "published_at": "Thu, 03 Dec 2026 12:15:38 +0000",
+          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+          "standfirst": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+          "content": "Without any announcement, AMD added seven new processors to its Ryzen 8000 desktop series. As reported by Wccftech, the new chips will be part of the existing Zen 4 lineup. The processors were discovered via fresh product pages on the AMD website. Each of the seven new 8000-series chips has been given a \"95\" model code and is tuned to a clock speed 100 MHz lower than that of its counterparts. The move extends the lifespan of the 8000 series, which debuted back in January 2024. The flagship offering in the new lineup, the Ryzen 7 8695G, illustrates this pattern perfectly. When the specs are compared to those of the existing Ryzen 7 8700G, they are nearly identical, save for 100 MHz reductions in base and boost clocks on the new entry. Model suffixes carry across to the newer models as well. The G parts have integrated graphics, GE variants have a lower-rated TDP, and F models lack the integrated graphics of the other chips. AMD product pages for the chips list boxed and tray part numbers, but AMD has yet to release any information regarding retail or OEM availability. The company is also listing PRO-branded versions, including the Ryzen 7 PRO 8695G. AMD’s new Ryzen 8000 desktop processors Processor Cores / threads Base / boost (GHz) L3 (MB) iGPU (cores) NPU (TOPS) TDP (W) Ryzen 7 8695G 8 / 16 4.1 / 5.0 16 780M (12) 16 65 Ryzen 7 8695F 8 / 16 4.0 / 4.9 16 None 16 65 Ryzen 5 8595G 6 / 12 4.2 / 4.9 16 760M (8) 16 65 Ryzen 5 8495G 6 / 12 3.4 / 4.9 16 740M (4) None 65 Ryzen 5 8495GE 6 / 12 3.3 / 4.9 16 740M (4) None 35 Ryzen 5 8395F 6 / 12 4.1 / 4.6 16 None None 65 Ryzen 3 8295GE 4 / 8 3.4 / 4.8 8 740M (4) None 35 Source: AMD product specifications. Integrated graphics are Radeon models; F-series processors require discrete graphics. Boost clocks and NPU performance are maximum values. NPU capabilities are unchanged from their predecessors. Read full article Comments",
+          "feed_position": 13,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
+      "popularity_score": 133
+    },
+    {
+      "id": "cluster_109",
+      "coverage": 1,
+      "updated_at": "Thu, 03 Dec 2026 10:31:08 +0000",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
+      "neutral_headline": "Amazon just broke its own record for the largest launch contract in history",
+      "items": [
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+          "published_at": "Thu, 03 Dec 2026 10:31:08 +0000",
+          "title": "Amazon just broke its own record for the largest launch contract in history",
+          "standfirst": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+          "content": "Amazon and Blue Origin, the top two contributors to Jeff Bezos' net worth, announced a deal Thursday to launch more than 5,000 next-generation broadband satellites on 120 flights of the New Glenn rocket. The launches are set to begin in 2029, with 50 flights on Blue Origin's existing New Glenn 7x2 rocket and 70 missions on the supercharged, yet-to-fly New Glenn 9x4, with nine booster engines, four upper stage engines, and a larger payload fairing volume. Before Thursday, Amazon's launch bookings totaled a little more than 100 rocket flights with a mix of launch providers: United Launch Alliance, Arianespace, Blue Origin, and SpaceX. Those launches are deploying Amazon's initial constellation of more than 3,200 satellites. The new order with Blue Origin will cover Amazon's needs for fielding the second generation of Amazon Leo Internet and direct-to-device satellites for mobility services.Read full article Comments",
+          "feed_position": 14,
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg"
+        }
+      ],
+      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
+      "popularity_score": 133
+    },
+    {
+      "id": "cluster_134",
       "coverage": 1,
       "updated_at": "Wed, 02 Dec 2026 20:35:19 +0000",
       "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
@@ -141,285 +414,12 @@
           "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
           "standfirst": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
           "content": "A New York state judge yesterday ordered Kalshi to stop offering sports gambling on its prediction market to residents under the age of 21, in response to a New York lawsuit alleging that Kalshi violated state gambling law by letting people between the ages of 18 and 20 place wagers. The restriction is temporary, but Kalshi may ultimately have to stop offering sports bets to New Yorkers entirely if it can't beat a lawsuit filed by the state attorney general. Kalshi has suffered notable losses in the case so far, despite the Trump administration's intervention to attempt to prevent New York from enforcing its gambling laws. New York County Judge Melissa Crane wrote, \"[T]here is a particular concern regarding younger users whose losses are disproportionate to their numbers. Accordingly, the court will enjoin Kalshi from offering any 'sports-related events contracts' on its platform to users under the age of 21.\"Read full article Comments",
-          "feed_position": 5,
+          "feed_position": 18,
           "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg"
         }
       ],
       "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg",
-      "popularity_score": 283.48108777777776
-    },
-    {
-      "id": "cluster_96",
-      "coverage": 1,
-      "updated_at": "Wed, 02 Dec 2026 17:05:18 +0000",
-      "title": "How new materials can beat copper for internal chip wiring",
-      "neutral_headline": "How new materials can beat copper for internal chip wiring",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-          "published_at": "Wed, 02 Dec 2026 17:05:18 +0000",
-          "title": "How new materials can beat copper for internal chip wiring",
-          "standfirst": "Wiring connections between transistors is a major bottleneck on chip performance.",
-          "content": "For decades, progress in computing has been a story about transistors getting smaller, but now the wires between those transistors are becoming a major bottleneck. “When we make transistors smaller and smaller, from planar transistors, to FinFET, to gate-all-around, the transistors are getting faster and faster,” said Haotian Su, an electrical engineer at Stanford University. “But interconnects are getting worse and worse because you need to make the wire smaller. And when you make the wire smaller, the resistance increases significantly.” The point where the wires overtook the transistors came long ago. By the 180-nanometer node, Su said, the delay contributed by the copper wiring, not the speed of the transistors themselves, was already setting the pace of the circuit. To get around this wiring bottleneck, his team has made wires from a material that does the opposite of what copper does: The narrower it gets, the lower its resistivity goes. The problem with copper Copper's problem comes down to the fact that its electrons travel a certain average distance before scattering—about 40 nanometers at room temperature. In a wire narrower than that, the electrons start colliding with the wire's own surfaces and grain boundaries instead of flowing freely. “Most studies show that when you shrink the thickness below about 20 nanometers, the resistivity starts increasing a lot,” Su said. “Roughly 10 to 20 nanometers is when copper becomes really bad.”Read full article Comments",
-          "feed_position": 7,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg",
-      "popularity_score": 263
-    },
-    {
-      "id": "cluster_103",
-      "coverage": 1,
-      "updated_at": "Wed, 02 Dec 2026 16:32:33 +0000",
-      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "neutral_headline": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-          "published_at": "Wed, 02 Dec 2026 16:32:33 +0000",
-          "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-          "standfirst": "State spent years digging through Amazon's trash to prevent pollution.",
-          "content": "Amazon has agreed to pay California $20 million to settle long-running claims that the e-commerce giant routinely and illegally disposed of hazardous waste, medical waste, and confidential customer records at facilities across the state. According to the complaint, California’s investigation began in 2017. Since then, over 50 waste inspections at 25 Amazon facilities in six counties revealed that Amazon was not complying with local laws when dumping large volumes of retail hazardous waste—like aerosol cans, electronic devices with circuit boards, gardening chemicals, and household batteries. Digging deeper into Amazon’s trash, inspectors also found over-the-counter products displaying confidential customer information, in addition to drug information, which the state categorizes as medical waste. The problem was worse at large facilities, including fulfillment centers, sortation centers, and delivery stations, but the state also found small facilities regularly contributed to the violations.Read full article Comments",
-          "feed_position": 8,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg",
-      "popularity_score": 253
-    },
-    {
-      "id": "cluster_113",
-      "coverage": 1,
-      "updated_at": "Wed, 02 Dec 2026 14:01:21 +0000",
-      "title": "Professor says West Point fired him for challenging climate science censorship",
-      "neutral_headline": "Professor says West Point fired him for challenging climate science censorship",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-          "published_at": "Wed, 02 Dec 2026 14:01:21 +0000",
-          "title": "Professor says West Point fired him for challenging climate science censorship",
-          "standfirst": "His lawsuit claims the academy censored climate science and violated his speech rights.",
-          "content": "In the 17 years Adam Kalkstein was a professor at the US Military Academy, he said, his teaching evaluations always said the same thing: His performance was exemplary and his character just as strong. What lost him his job teaching climate science this year was simply trying to do it properly, he says in a lawsuit against the academy and three current or former leaders. His dismissal came after he protested a verbal order to not mention human activity’s influence on climate change in his classes, according to his lawsuit, filed in August in the US District Court for the Southern District of New York. He argues that the academy—better known as West Point—violated his First Amendment rights to free speech.Read full article Comments",
-          "feed_position": 9,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg",
-      "popularity_score": 251
-    },
-    {
-      "id": "cluster_116",
-      "coverage": 1,
-      "updated_at": "Wed, 02 Dec 2026 13:00:22 +0000",
-      "title": "You can now hail a robotaxi through Uber in Las Vegas",
-      "neutral_headline": "You can now hail a robotaxi through Uber in Las Vegas",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-          "published_at": "Wed, 02 Dec 2026 13:00:22 +0000",
-          "title": "You can now hail a robotaxi through Uber in Las Vegas",
-          "standfirst": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
-          "content": "Yet more robotaxis are coming to the streets of Las Vegas, now on Uber’s ride-hailing network. The Hyundai Ioniq 5s, which feature a self-driving stack developed by Motional, will join the Waymo minivans and Zoox’s pod-like robotaxis in picking up riders from hotels on the strip and other entertainment destinations. “Las Vegas is becoming an exciting destination for autonomous vehicles, and we're thrilled to take another big step forward with Motional,” said Andrew Macdonald, president and chief operating officer at Uber. “By bringing Motional's fully driverless robotaxis to the Uber platform, we're giving more people the opportunity to experience this technology firsthand, with the convenience and reliability they already expect from Uber.” Motional is majority-owned by Hyundai and was originally created by the Korean automaker together with Aptiv in 2020. By then, Aptiv had been conducting test drives with humans onboard for some time; by 2021 it had conducted more than 100,000 rides with safety drivers, it told Ars.Read full article Comments",
-          "feed_position": 10,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-1152x648.jpg",
-      "popularity_score": 148
-    },
-    {
-      "id": "cluster_147",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 19:00:41 +0000",
-      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-      "neutral_headline": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
-          "published_at": "Tue, 01 Dec 2026 19:00:41 +0000",
-          "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-          "standfirst": "New features are rolling out on Android starting today.",
-          "content": "Google is sneaking in one more spate of Android updates before the year is out. Google has announced two updates today, one limited to Android 17 devices and the other rolling out to a wider range of phones and tablets. No matter what Android you've got in your hand, there's probably something new. The Android 17 December update includes four features—well, technically five, but we know almost nothing about the supposed improvements to Android foldable multitasking. The blog post only mentions \"easier foldable multitasking,\" but Google tells us Android 17 foldables will get a top window handle similar to the one Samsung has had forever. You'll be able to use that handle to jump into split-screen more quickly, and Bubbles will have a new full-screen shortcut. Of the features that have been detailed, the most prominent offering is expanded theming. On supported devices, you'll be able to choose between different color hue settings: natural, soft, bright, and bold. There will also be an intensity slider for tweaking the way theme colors appear on the screen. Google frames the theme changes as an Android 17 update, but it's mostly going to be a Pixel feature, as almost every other OEM has its own theming system.Read full article Comments",
-          "feed_position": 17,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg",
-      "popularity_score": 148
-    },
-    {
-      "id": "cluster_150",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 18:40:54 +0000",
-      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "neutral_headline": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-          "published_at": "Tue, 01 Dec 2026 18:40:54 +0000",
-          "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-          "standfirst": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-          "content": "Nvidia CEO Jensen Huang told US lawmakers today that he doesn't believe he gave any secret information to Alice Huang and that he did not believe she was a spy when he had a relationship with her. \"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" the Nvidia CEO said in his opening statement, which was provided to news organizations. \"During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the US government.\" Jensen Huang is speaking today to leaders of the House Foreign Affairs Committee and the Select Committee on China. Instead of giving public testimony, Huang is speaking to lawmakers in a closed-door transcribed interview, a press release said. The interview with Huang involves only the Republican chair and top Democrat of each committee, rather than all the committees' members.Read full article Comments",
-          "feed_position": 18,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
-      "popularity_score": 139
-    },
-    {
-      "id": "cluster_119",
-      "coverage": 1,
-      "updated_at": "Wed, 02 Dec 2026 12:00:02 +0000",
-      "title": "Do adults need a measles booster vaccine? It&#039;s complicated.",
-      "neutral_headline": "Do adults need a measles booster vaccine? It&#039;s complicated.",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
-          "published_at": "Wed, 02 Dec 2026 12:00:02 +0000",
-          "title": "Do adults need a measles booster vaccine? It&#039;s complicated.",
-          "standfirst": "The quick guide for protecting yourself against measles now that it's back",
-          "content": "The measles virus—the most contagious virus known to humans—continues to rage across the US. There have been at least 43 outbreaks this year, and nearly every state has reported infections. The national case count is now over 6,000, the highest tally since 1991, and at least 15 people have died, including several babies. The situation came to a head last month when international health authorities formally announced that the US had lost its measles elimination status—an embarrassing backslide from a public health milestone achieved in 2000. But as temperatures drop and holiday gatherings get underway, health officials fear things could get worse. In pre-vaccine days, measles was a winter virus. With this volatile virus, more Americans are questioning if they're adequately protected in a country where vaccination rates have fallen below protective levels. Do adults need booster shots? Should infants get vaccinated earlier?Read full article Comments",
-          "feed_position": 11,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/03/GettyImages-2202122534-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2025/03/GettyImages-2202122534-1152x648.jpg",
-      "popularity_score": 133
-    },
-    {
-      "id": "cluster_136",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 22:51:08 +0000",
-      "title": "FAA&#039;s root-cause analysis of nationwide ground stop may neglect bigger problem",
-      "neutral_headline": "FAA&#039;s root-cause analysis of nationwide ground stop may neglect bigger problem",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-          "published_at": "Tue, 01 Dec 2026 22:51:08 +0000",
-          "title": "FAA&#039;s root-cause analysis of nationwide ground stop may neglect bigger problem",
-          "standfirst": "The FAA head flagged a tech issue without committing to a better process.",
-          "content": "The US Federal Aviation Administration claims to have identified the root cause of the nationwide air traffic ground stop that led to widespread flight cancellations and days of travel delays for millions of airline passengers on November 13. But the agency has not committed to changing its risk assessments or oversight of private contractors who work on components of the national airspace system. The problem that cascaded into a flood of data to the FAA Telecommunications Infrastructure network stemmed from the “bad installation” and “bad configuration” of a router rather than a faulty device, said FAA Administrator Bryan Bedford during a congressional hearing held on December 1. He compared the issue to a “self-inflicted” denial-of-service attack on the FAA network. Bedford promised that the issue identified in the “preliminary root cause analysis” will be fixed, and suggested that the federal agency would “do better surveillance” of contractor work.Read full article Comments",
-          "feed_position": 12,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg",
-      "popularity_score": 133
-    },
-    {
-      "id": "cluster_139",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 21:21:33 +0000",
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "neutral_headline": "German company sets its sights on super heavy rocket after historic launch",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-          "published_at": "Tue, 01 Dec 2026 21:21:33 +0000",
-          "title": "German company sets its sights on super heavy rocket after historic launch",
-          "standfirst": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-          "content": "Isar Aerospace, the Munich-based startup that achieved Europe's first fully commercial orbital launch three months ago, announced Monday it is developing a significantly larger rocket designed to loft 50 metric tons of payload mass to low-Earth orbit. The new rocket's specs place it near the threshold of heavy-lift and super heavy-lift launch vehicles, with a lift capacity just above that of Blue Origin's New Glenn 7x2 rocket and double the performance of the most powerful variant of Europe's flagship Ariane 64 rocket. Isar has named its new vehicle the Spectrum Super Heavy, continuing the Spectrum name used by the company's existing 1-metric-ton-class rocket. Spectrum was successful on its second launch attempt in September, becoming the first privately funded European rocket to reach orbit and beating a slew of other European startups to the mark.Read full article Comments",
-          "feed_position": 13,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg",
-      "popularity_score": 133
-    },
-    {
-      "id": "cluster_141",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 21:10:04 +0000",
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "neutral_headline": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-          "published_at": "Tue, 01 Dec 2026 21:10:04 +0000",
-          "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-          "standfirst": "Xerox is making new QR code stickers for the affected devices in the UK.",
-          "content": "Xerox is warning customers that the QR codes on stickers placed on some of its printers in the United Kingdom started sending users to Chinese-language pornography. The QR codes in question originally linked to a support website run by Arena Group, which Xerox bought in 2020. But BleepingComputer reported today receiving emails from multiple people, including one who said their firm has \"a couple hundred\" Xerox printers, saying that the QR codes on their printers lead to a porn site now. Additionally, an Arena Group support website that’s in the PDF manuals of “several” printers now leads to porn, BleepingComputer reported.Read full article Comments",
-          "feed_position": 14,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg",
-      "popularity_score": 133
-    },
-    {
-      "id": "cluster_143",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 21:01:18 +0000",
-      "title": "Making cement in seconds just needs a really big microwave",
-      "neutral_headline": "Making cement in seconds just needs a really big microwave",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-          "published_at": "Tue, 01 Dec 2026 21:01:18 +0000",
-          "title": "Making cement in seconds just needs a really big microwave",
-          "standfirst": "Approach can also recycle material from ground-up concrete.",
-          "content": "The standard way of making cement involves grinding limestone and clay into powder, feeding it into a huge rotary kiln, and heating it to about 1,450° Celsius by burning fossil fuels. The kiln turns constantly to prevent the contents from welding themselves to the walls, and the mixture is kept mostly solid. Hours later, out come nodules called clinker, which can be ground with gypsum to make Portland cement. Nearly every attempt to make cement greener involves tweaking this process. Now, a recent Nature paper suggests there is a fundamentally different way to make cement. The team behind the paper, led by Paulo Monteiro, an environmental engineer at the University of California, Berkeley, argues that instead of baking the ingredients for hours, we should melt them in seconds with microwaves. 4 billion tons Cement accounts for roughly 7.5 percent of human carbon dioxide emissions, and only about 40 percent of that comes from burning a fossil fuel to heat the kiln. The rest comes out of the limestone itself, which releases CO2 when heated.Read full article Comments",
-          "feed_position": 15,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg",
-      "popularity_score": 133
-    },
-    {
-      "id": "cluster_146",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 19:17:08 +0000",
-      "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
-      "neutral_headline": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption...",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-          "published_at": "Tue, 01 Dec 2026 19:17:08 +0000",
-          "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
-          "standfirst": "New algorithm is wildly impractical. Here's why it matters anyway.",
-          "content": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \"It’s the End of the World as We Know It.\" Now that the paper has been published, another song comes to mind: \"Is That All There Is?\" The unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the paper described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA. Important, but not for the reasons we were told To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512—the weakest form of ML-KEM—the algorithm produces intermediate mathematical problems with more than 210,400, or roughly 103,131, dimensions. Each dimension represents an independent coordinate in the mathematical space being analyzed.Read full article Comments",
-          "feed_position": 16,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
-      "popularity_score": 133
-    },
-    {
-      "id": "cluster_151",
-      "coverage": 1,
-      "updated_at": "Tue, 01 Dec 2026 18:30:04 +0000",
-      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-      "neutral_headline": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-      "items": [
-        {
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-          "published_at": "Tue, 01 Dec 2026 18:30:04 +0000",
-          "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-          "standfirst": "Best Buy said it would stop selling physical movie discs in 2024.",
-          "content": "Best Buy is selling Blu-ray discs again due to growing interest from collectors, CEO Jason Bonfig confirmed during the retailer’s most recent earnings call. Speaking with investors last week, he said Best Buy’s online marketplace, where third-party sellers began selling Blu-rays and DVDs in 2025, has helped the company identify “emerging demand,” according to a transcript of the call. He added:Read full article Comments",
-          "feed_position": 19,
-          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg"
-        }
-      ],
-      "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg",
-      "popularity_score": 133
+      "popularity_score": 130
     }
   ]
 }
