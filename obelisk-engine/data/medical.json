@@ -1,17 +1,87 @@
 {
   "clinical": {
-    "updated_at": "2026-12-27T17:16:13.493Z",
+    "updated_at": "2026-12-27T22:46:31.710Z",
     "clusters": []
   },
   "professional": {
-    "updated_at": "2026-12-27T17:16:17.687Z",
+    "updated_at": "2026-12-27T22:46:36.815Z",
     "clusters": []
   },
   "patient_signals": {
-    "updated_at": "2026-12-27T17:16:17.549Z",
+    "updated_at": "2026-12-27T22:46:36.680Z",
     "clusters": [
       {
         "id": "cluster_0",
+        "coverage": 1,
+        "updated_at": "Sun, 27 Dec 2026 22:04:40 GMT",
+        "title": "US northeast braces for another powerful winter storm",
+        "neutral_headline": "US northeast braces for another powerful winter storm",
+        "items": [
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 27 Dec 2026 22:04:40 GMT",
+            "title": "US northeast braces for another powerful winter storm",
+            "standfirst": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+            "content": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+            "feed_position": 0,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg"
+      },
+      {
+        "id": "cluster_1",
+        "coverage": 1,
+        "updated_at": "Sun, 27 Dec 2026 21:44:10 GMT",
+        "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "neutral_headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "items": [
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 27 Dec 2026 21:44:10 GMT",
+            "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+            "standfirst": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+            "content": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+            "feed_position": 18,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e0b/live/eb1c0790-023d-11f2-857b-116d6e26972c.jpg"
+          },
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 27 Dec 2026 19:07:14 GMT",
+            "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+            "standfirst": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+            "content": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+            "feed_position": 19,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e0b/live/eb1c0790-023d-11f2-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cluster_2",
+        "coverage": 1,
+        "updated_at": "Sun, 27 Dec 2026 21:37:11 GMT",
+        "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+        "neutral_headline": "Parents urged to swap screens for balls and bats or risk skills crisis",
+        "items": [
+          {
+            "source": "BBC Health",
+            "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 27 Dec 2026 21:37:11 GMT",
+            "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+            "standfirst": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+            "content": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+            "feed_position": 13,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg"
+      },
+      {
+        "id": "cluster_3",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 16:20:42 GMT",
         "title": "How snacks are attempting a healthy makeover with a protein injection",
@@ -29,7 +99,7 @@
         ]
       },
       {
-        "id": "cluster_1",
+        "id": "cluster_4",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 13:34:38 GMT",
         "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -42,14 +112,14 @@
             "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
             "standfirst": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
             "content": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-            "feed_position": 0,
+            "feed_position": 1,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
       },
       {
-        "id": "cluster_2",
+        "id": "cluster_5",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 12:00:51 GMT",
         "title": "Nostalgia is in – but constantly hankering for the past has made me miserable",
@@ -67,7 +137,7 @@
         ]
       },
       {
-        "id": "cluster_3",
+        "id": "cluster_6",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 12:00:50 GMT",
         "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline",
@@ -85,7 +155,7 @@
         ]
       },
       {
-        "id": "cluster_4",
+        "id": "cluster_7",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 09:28:35 GMT",
         "title": "Why 2027 could be a bumpy year for NI's health service",
@@ -98,14 +168,14 @@
             "title": "Why 2027 could be a bumpy year for NI's health service",
             "standfirst": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
             "content": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
-            "feed_position": 13,
+            "feed_position": 14,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ff/live/72754bf0-f96c-11f1-aa4a-73337801dd7a.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ff/live/72754bf0-f96c-11f1-aa4a-73337801dd7a.jpg"
       },
       {
-        "id": "cluster_5",
+        "id": "cluster_8",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 09:22:35 GMT",
         "title": "The sky's the limit - what can you do with a school that cost £1?",
@@ -118,14 +188,14 @@
             "title": "The sky's the limit - what can you do with a school that cost £1?",
             "standfirst": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
             "content": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
-            "feed_position": 18,
+            "feed_position": 20,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8feb/live/af41c770-feb7-11f1-9254-ef00a0bb8b1e.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8feb/live/af41c770-feb7-11f1-9254-ef00a0bb8b1e.jpg"
       },
       {
-        "id": "cluster_6",
+        "id": "cluster_9",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 07:17:44 GMT",
         "title": "New Manx scheme could pay landowners to help nature",
@@ -145,7 +215,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png"
       },
       {
-        "id": "cluster_7",
+        "id": "cluster_10",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 07:14:48 GMT",
         "title": "Beavers and their baby create new wetland habitat",
@@ -165,7 +235,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f98b/live/994c9840-fe18-11f1-946f-6352b676968a.jpg"
       },
       {
-        "id": "cluster_8",
+        "id": "cluster_11",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 07:08:19 GMT",
         "title": "Rise in rare bird sightings part of climate change",
@@ -185,7 +255,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9241/live/dcdf0e20-fd51-11f1-846a-eb263a05727a.jpg"
       },
       {
-        "id": "cluster_9",
+        "id": "cluster_12",
         "coverage": 1,
         "updated_at": "Sun, 27 Dec 2026 06:38:24 GMT",
         "title": "Can putting away digital screens make for a happier life?",
@@ -198,14 +268,14 @@
             "title": "Can putting away digital screens make for a happier life?",
             "standfirst": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
             "content": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-            "feed_position": 1,
+            "feed_position": 2,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg"
       },
       {
-        "id": "cluster_10",
+        "id": "cluster_13",
         "coverage": 1,
         "updated_at": "Sat, 26 Dec 2026 16:00:26 GMT",
         "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
@@ -223,7 +293,7 @@
         ]
       },
       {
-        "id": "cluster_11",
+        "id": "cluster_14",
         "coverage": 1,
         "updated_at": "Sat, 26 Dec 2026 15:12:08 GMT",
         "title": "US storm continues to disrupt holiday travel",
@@ -236,14 +306,14 @@
             "title": "US storm continues to disrupt holiday travel",
             "standfirst": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
             "content": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-            "feed_position": 2,
+            "feed_position": 3,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
       },
       {
-        "id": "cluster_12",
+        "id": "cluster_15",
         "coverage": 1,
         "updated_at": "Sat, 26 Dec 2026 12:10:29 GMT",
         "title": "At least 14 elderly people killed in retirement home fire in Brazil",
@@ -261,29 +331,11 @@
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg"
-      },
-      {
-        "id": "cluster_13",
-        "coverage": 1,
-        "updated_at": "Fri, 25 Dec 2026 18:06:22 GMT",
-        "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-        "neutral_headline": "100,000 cancer patients kept waiting as nearly all hospital trusts...",
-        "items": [
-          {
-            "source": "Guardian Health",
-            "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-            "published_at": "Fri, 25 Dec 2026 18:06:22 GMT",
-            "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-            "standfirst": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal.The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue reading...",
-            "content": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal.The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue reading...",
-            "feed_position": 4
-          }
-        ]
       }
     ]
   },
   "month_in_research": {
-    "updated_at": "2026-12-27T17:16:17.687Z",
+    "updated_at": "2026-12-27T22:46:36.815Z",
     "clusters": []
   }
 }
