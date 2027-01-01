@@ -1,17 +1,87 @@
 {
   "clinical": {
-    "updated_at": "2026-12-31T18:25:54.864Z",
+    "updated_at": "2027-01-01T00:00:08.975Z",
     "clusters": []
   },
   "professional": {
-    "updated_at": "2026-12-31T18:25:57.113Z",
+    "updated_at": "2027-01-01T00:00:15.218Z",
     "clusters": []
   },
   "patient_signals": {
-    "updated_at": "2026-12-31T18:25:56.518Z",
+    "updated_at": "2027-01-01T00:00:15.164Z",
     "clusters": [
       {
         "id": "cluster_0",
+        "coverage": 1,
+        "updated_at": "Thu, 31 Dec 2026 21:00:00 GMT",
+        "title": "BBC Inside Science",
+        "neutral_headline": "BBC Inside Science",
+        "items": [
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 31 Dec 2026 21:00:00 GMT",
+            "title": "BBC Inside Science",
+            "standfirst": "What does 2027 have in store for science?",
+            "content": "What does 2027 have in store for science?",
+            "feed_position": 33,
+            "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
+          },
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 31 Dec 2026 17:00:00 GMT",
+            "title": "BBC Inside Science",
+            "standfirst": "What does 2027 have in store for science?",
+            "content": "What does 2027 have in store for science?",
+            "feed_position": 34,
+            "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
+      },
+      {
+        "id": "cluster_1",
+        "coverage": 1,
+        "updated_at": "Thu, 31 Dec 2026 19:11:20 GMT",
+        "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+        "neutral_headline": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+        "items": [
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 31 Dec 2026 19:11:20 GMT",
+            "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+            "standfirst": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+            "content": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+            "feed_position": 0,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cluster_2",
+        "coverage": 1,
+        "updated_at": "Thu, 31 Dec 2026 18:59:27 GMT",
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "neutral_headline": "California's Rose Parade postponed for first time ever over relentless storm",
+        "items": [
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 31 Dec 2026 18:59:27 GMT",
+            "title": "California's Rose Parade postponed for first time ever over relentless storm",
+            "standfirst": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+            "content": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+            "feed_position": 1,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+      },
+      {
+        "id": "cluster_3",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 17:53:40 GMT",
         "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -24,14 +94,14 @@
             "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
             "standfirst": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
             "content": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-            "feed_position": 0,
+            "feed_position": 2,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
       },
       {
-        "id": "cluster_1",
+        "id": "cluster_4",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 17:30:02 GMT",
         "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
@@ -49,16 +119,16 @@
         ]
       },
       {
-        "id": "cluster_2",
+        "id": "cluster_5",
         "coverage": 1,
-        "updated_at": "Thu, 31 Dec 2026 17:03:59 GMT",
+        "updated_at": "Thu, 31 Dec 2026 17:03:58 GMT",
         "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
         "neutral_headline": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
         "items": [
           {
             "source": "Guardian Health",
             "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-            "published_at": "Thu, 31 Dec 2026 17:03:59 GMT",
+            "published_at": "Thu, 31 Dec 2026 17:03:58 GMT",
             "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
             "standfirst": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in ScotlandSnow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services.Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office. Continue reading...",
             "content": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in ScotlandSnow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services.Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office. Continue reading...",
@@ -67,27 +137,7 @@
         ]
       },
       {
-        "id": "cluster_3",
-        "coverage": 1,
-        "updated_at": "Thu, 31 Dec 2026 17:00:00 GMT",
-        "title": "BBC Inside Science",
-        "neutral_headline": "BBC Inside Science",
-        "items": [
-          {
-            "source": "BBC Science",
-            "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 31 Dec 2026 17:00:00 GMT",
-            "title": "BBC Inside Science",
-            "standfirst": "What does 2027 have in store for science?",
-            "content": "What does 2027 have in store for science?",
-            "feed_position": 33,
-            "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-          }
-        ],
-        "featured_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-      },
-      {
-        "id": "cluster_4",
+        "id": "cluster_6",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 16:30:59 GMT",
         "title": "Wildcats breed in England for first time in a century",
@@ -107,7 +157,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png"
       },
       {
-        "id": "cluster_5",
+        "id": "cluster_7",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 16:15:48 GMT",
         "title": "The food industry needs its own tobacco moment | Letters",
@@ -125,7 +175,7 @@
         ]
       },
       {
-        "id": "cluster_6",
+        "id": "cluster_8",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 16:12:19 GMT",
         "title": "A safe walk in the park is no easy feat | Brief letters",
@@ -143,27 +193,7 @@
         ]
       },
       {
-        "id": "cluster_7",
-        "coverage": 1,
-        "updated_at": "Thu, 31 Dec 2026 14:48:18 GMT",
-        "title": "California's Rose Parade postponed for first time ever over relentless storm",
-        "neutral_headline": "California's Rose Parade postponed for first time ever over relentless storm",
-        "items": [
-          {
-            "source": "BBC Science",
-            "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 31 Dec 2026 14:48:18 GMT",
-            "title": "California's Rose Parade postponed for first time ever over relentless storm",
-            "standfirst": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-            "content": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-            "feed_position": 1,
-            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-          }
-        ],
-        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-      },
-      {
-        "id": "cluster_8",
+        "id": "cluster_9",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 13:00:52 GMT",
         "title": "My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox",
@@ -181,7 +211,7 @@
         ]
       },
       {
-        "id": "cluster_9",
+        "id": "cluster_10",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 13:00:51 GMT",
         "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
@@ -199,7 +229,7 @@
         ]
       },
       {
-        "id": "cluster_10",
+        "id": "cluster_11",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 12:34:04 GMT",
         "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
@@ -212,14 +242,14 @@
             "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
             "standfirst": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
             "content": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-            "feed_position": 2,
+            "feed_position": 3,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
       },
       {
-        "id": "cluster_11",
+        "id": "cluster_12",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 11:20:21 GMT",
         "title": "Yellow weather warning for icy surfaces across NI on NYE",
@@ -232,14 +262,14 @@
             "title": "Yellow weather warning for icy surfaces across NI on NYE",
             "standfirst": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
             "content": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
-            "feed_position": 3,
+            "feed_position": 4,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3105/live/06aa3820-08ce-11f1-bed4-8368e91e11b3.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3105/live/06aa3820-08ce-11f1-bed4-8368e91e11b3.jpg"
       },
       {
-        "id": "cluster_12",
+        "id": "cluster_13",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 10:50:55 GMT",
         "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
@@ -259,7 +289,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9aad/live/83e000c0-051e-11f2-83aa-1be806eb3ef7.jpg"
       },
       {
-        "id": "cluster_13",
+        "id": "cluster_14",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 10:00:46 GMT",
         "title": "Now that we’ve maxxed out the craze for maxxing, it’s a good time to minimise | André Spicer",
@@ -277,7 +307,7 @@
         ]
       },
       {
-        "id": "cluster_14",
+        "id": "cluster_15",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 07:00:45 GMT",
         "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
@@ -295,7 +325,7 @@
         ]
       },
       {
-        "id": "cluster_15",
+        "id": "cluster_16",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 06:52:41 GMT",
         "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
@@ -308,14 +338,14 @@
             "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
             "standfirst": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
             "content": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-            "feed_position": 4,
+            "feed_position": 5,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg"
       },
       {
-        "id": "cluster_16",
+        "id": "cluster_17",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 06:31:45 GMT",
         "title": "MBE for campaigner who got menopause on curriculum",
@@ -335,7 +365,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11aa/live/087904b0-0445-11f2-b2f2-99ab563de293.jpg"
       },
       {
-        "id": "cluster_17",
+        "id": "cluster_18",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 06:14:43 GMT",
         "title": "Astronaut wants to inspire more girls into space",
@@ -355,7 +385,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg"
       },
       {
-        "id": "cluster_18",
+        "id": "cluster_19",
         "coverage": 1,
         "updated_at": "Thu, 31 Dec 2026 06:13:34 GMT",
         "title": "What hit the headlines in Sussex this year?",
@@ -373,31 +403,11 @@
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaa6/live/7750f470-f45f-11f0-9d3e-19fc3cce7a2f.jpg"
-      },
-      {
-        "id": "cluster_19",
-        "coverage": 1,
-        "updated_at": "Thu, 31 Dec 2026 06:10:39 GMT",
-        "title": "How heatwaves are causing mass fish deaths",
-        "neutral_headline": "How heatwaves are causing mass fish deaths",
-        "items": [
-          {
-            "source": "BBC Science",
-            "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 31 Dec 2026 06:10:39 GMT",
-            "title": "How heatwaves are causing mass fish deaths",
-            "standfirst": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-            "content": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-            "feed_position": 15,
-            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png"
-          }
-        ],
-        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png"
       }
     ]
   },
   "month_in_research": {
-    "updated_at": "2026-12-31T18:25:57.114Z",
+    "updated_at": "2027-01-01T00:00:15.218Z",
     "clusters": []
   }
 }
